@@ -28,12 +28,12 @@
   <text class="mono head" x="20" y="25" font-size="15" font-weight="700">LIVIA CAPITAL · RESEARCH TERMINAL</text>
   <circle class="up live" cx="410" cy="19" r="4.5"/>
   <text class="mono up" x="421" y="25" font-size="12">LIVE</text>
-  <text class="mono dim" x="700" y="25" font-size="11" text-anchor="end">Mon, Nov 30 2026</text>
+  <text class="mono dim" x="700" y="25" font-size="11" text-anchor="end">Tue, Dec 01 2026</text>
 
   <!-- headline -->
   <text class="mono head" x="20"  y="80" font-size="32" font-weight="700">$LIVIA</text>
-  <text class="mono dim"  x="180" y="80" font-size="17">1,437.29</text>
-  <text class="mono"      x="310" y="80" font-size="23" font-weight="700" fill="#3fb950">▲ +2.7%</text>
+  <text class="mono dim"  x="180" y="80" font-size="17">1,414.79</text>
+  <text class="mono"      x="310" y="80" font-size="23" font-weight="700" fill="#3fb950">▲ +1.1%</text>
   <rect x="520" y="57" width="180" height="30" rx="7" fill="#0f2a17" stroke="#1f5132"/>
   <text class="mono up"   x="610" y="77" font-size="14" font-weight="700" text-anchor="middle">STRONG BUY</text>
   <text class="mono dim"  x="20"  y="104" font-size="12.5">Software / Data Engineer · MS Information Systems @ Northeastern</text>
@@ -63,8 +63,8 @@
     <text class="up" x="700" y="252" text-anchor="end">▲ hot sector</text>
 
     <text class="lbl" x="20" y="278">WEATHER</text>
-    <text class="val" x="150" y="278">Boston 54°F 🌧️</text>
-    <text class="up" x="700" y="278" text-anchor="end">▲ rain</text>
+    <text class="val" x="150" y="278">Boston 41°F ☀️</text>
+    <text class="up" x="700" y="278" text-anchor="end">▲ clear skies</text>
 
     <text class="lbl" x="20" y="304">COFFEE</text>
     <rect x="150" y="294" width="9" height="11" rx="1.5" fill="#3fb950"/>
@@ -80,8 +80,8 @@
 
   <!-- sparkline -->
   <text class="mono dim" x="20" y="356" font-size="11">SKILL INDEX · 12MO</text>
-  <path d="M20 410 L 20 384 L 72 387 L 125 391 L 177 392 L 229 390 L 282 386 L 334 386 L 386 381 L 438 379 L 491 382 L 543 377 L 595 372 L 648 376 L 700 371 L 700 410 Z" fill="url(#spark)"/>
-  <path d="M20 384 L 72 387 L 125 391 L 177 392 L 229 390 L 282 386 L 334 386 L 386 381 L 438 379 L 491 382 L 543 377 L 595 372 L 648 376 L 700 371" fill="none" stroke="#3fb950" stroke-width="2.2"/>
+  <path d="M20 410 L 20 389 L 72 387 L 125 391 L 177 387 L 229 386 L 282 389 L 334 390 L 386 393 L 438 393 L 491 388 L 543 392 L 595 391 L 648 388 L 700 386 L 700 410 Z" fill="url(#spark)"/>
+  <path d="M20 389 L 72 387 L 125 391 L 177 387 L 229 386 L 282 389 L 334 390 L 386 393 L 438 393 L 491 388 L 543 392 L 595 391 L 648 388 L 700 386" fill="none" stroke="#3fb950" stroke-width="2.2"/>
 
   <!-- ticker tape -->
   <g clip-path="url(#card)">
